@@ -68,6 +68,7 @@ exclude:
   - package-lock.json
   - lighthouserc.json
   - README.md
+  - SECURITY.md
   - LICENSE
 
 # SEO settings
